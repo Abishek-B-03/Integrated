@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu — Sri Bakery</title>
+  <link rel="stylesheet" href="stylesheets/style.css" />
+
+  <!-- Hamburger toggle script -->
+  <script>
+    function toggleMenu() {
+      const navLinks = document.querySelector('.nav-links');
+      navLinks.classList.toggle('open');
+    }
+  </script>
+</head>
+<body>
+
+  <!-- ========================
+       NAVBAR
+  ======================== -->
+  <nav class="navbar">
+    <div class="brand">Sri Bakery</div>
+    <button class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========================
+       PAGE HEADER
+  ======================== -->
+  <section class="page-header">
+    <h1>Our Menu</h1>
+    <p>Baked fresh every morning — pick your favourites</p>
+  </section>
+
+  <!-- ========================
+       MENU GRID
+  ======================== -->
+  <section class="menu-section">
+
+    <!-- Breads -->
+    <h2 class="category-title">🍞 Breads</h2>
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <div class="menu-icon">🍞</div>
+        <h3>White Bread Loaf</h3>
+        <p>Soft and fluffy, perfect for your morning toast.</p>
+        <div class="menu-footer">
+          <span class="price">₹35</span>
+          <a href="https://wa.me/917010284052?text=Hi%2C%20I%20would%20like%20to%20order%20White%20Bread%20Loaf" class="order-btn" target="_blank">Order</a>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-icon">🌾</div>
+        <h3>Whole Wheat Bread</h3>
+        <p>Nutritious and hearty — a healthy everyday choice.</p>
+        <div class="menu-footer">
+          <span class="price">₹45</span>
+          <a href="https://wa.me/917010284052?text=Hi%2C%20I%20would%20like%20to%20order%20Whole%20Wheat%20Bread" class="order-btn" target="_blank">Order</a>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-icon">🧄</div>
+        <h3>Garlic Bread</h3>
+        <p>Crispy, buttery, and loaded with fresh garlic flavour.</p>
+        <div class="menu-footer">
+          <span class="price">₹55</span>
+          <a href="https://wa.me/917010284052?text=Hi%2C%20I%20would%20like%20to%20order%20Garlic%20Bread" class="order-btn" target="_blank">Order</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Cakes -->
+    <h2 class="category-title">🎂 Cakes</h2>
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <div class="menu-icon">🎂</div>
+        <h3>Plum Cake</h3>
+        <p>Rich and dense, loaded with dry fruits. A festive favourite.</p>
+        <div class="menu-footer">
+          <span class="price">₹180</span>
+          <a href="https://wa.me/917010284052?text=Hi%2C%20I%20would%20like%20to%20order%20Plum%20Cake" class="order-btn" target="_blank">Order</a>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-icon">🍰</div>
+        <h3>Black Forest Cake</h3>
+        <p>Layers of chocolate sponge, cream, and cherries.</p>
+        <div class="menu-footer">
+          <span class="price">₹220</span>
+          <a href="https://wa.me/917010284052?text=Hi%2C%20I%20would%20like%20to%20order%20Black%20Forest%20Cake" class="order-btn" target="_blank">Order</a>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-icon">🍮</div>
+        <h3>Vanilla Sponge Cake</h3>
+        <p>Light, airy, and classically delicious. A timeless treat.</p>
+        <div class="menu-footer">
+          <span class="price">₹150</span>
+          <a href="https://wa.me/917010284052?text=Hi%2C%20I%20would%20like%20to%20order%20Vanilla%20Sponge%20Cake" class="order-btn" target="_blank">Order</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Buns & Rolls -->
+    <h2 class="category-title">🧁 Buns & Rolls</h2>
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <div class="menu-icon">🧁</div>
+        <h3>Cream Bun</h3>
+        <p>Pillowy soft buns filled with fresh whipped cream.</p>
+        <div class="menu-footer">
+          <span class="price">₹20</span>
+          <a href="https://wa.me/917010284052?text=Hi%2C%20I%20would%20like%20to%20order%20Cream%20Bun" class="order-btn" target="_blank">Order</a>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-icon">🍞</div>
+        <h3>Dinner Roll</h3>
+        <p>Small, soft, and perfect alongside any meal.</p>
+        <div class="menu-footer">
+          <span class="price">₹15</span>
+          <a href="https://wa.me/917010284052?text=Hi%2C%20I%20would%20like%20to%20order%20Dinner%20Roll" class="order-btn" target="_blank">Order</a>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-icon">🌶️</div>
+        <h3>Masala Bun</h3>
+        <p>Spiced with a Chennai twist — a savoury local favourite.</p>
+        <div class="menu-footer">
+          <span class="price">₹25</span>
+          <a href="https://wa.me/917010284052?text=Hi%2C%20I%20would%20like%20to%20order%20Masala%20Bun" class="order-btn" target="_blank">Order</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Cookies & Snacks -->
+    <h2 class="category-title">🍪 Cookies & Snacks</h2>
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <div class="menu-icon">🍪</div>
+        <h3>Butter Cookies</h3>
+        <p>Crispy, melt-in-your-mouth cookies baked to golden perfection.</p>
+        <div class="menu-footer">
+          <span class="price">₹60</span>
+          <a href="https://wa.me/917010284052?text=Hi%2C%20I%20would%20like%20to%20order%20Butter%20Cookies" class="order-btn" target="_blank">Order</a>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-icon">🥐</div>
+        <h3>Khari Biscuit</h3>
+        <p>Flaky, buttery layers — best enjoyed with chai.</p>
+        <div class="menu-footer">
+          <span class="price">₹40</span>
+          <a href="https://wa.me/917010284052?text=Hi%2C%20I%20would%20like%20to%20order%20Khari%20Biscuit" class="order-btn" target="_blank">Order</a>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <div class="menu-icon">☕</div>
+        <h3>Cake Rusk</h3>
+        <p>Twice-baked and perfectly crunchy — a tea-time classic.</p>
+        <div class="menu-footer">
+          <span class="price">₹50</span>
+          <a href="https://wa.me/917010284052?text=Hi%2C%20I%20would%20like%20to%20order%20Cake%20Rusk" class="order-btn" target="_blank">Order</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================
+       FOOTER
+  ======================== -->
+  <footer class="footer">
+    <p>Sri Bakery &copy; 2025. All rights reserved.</p>
+    <a href="https://wa.me/917010284052" class="whatsapp-link" target="_blank">
+      📲 Order on WhatsApp
+    </a>
+  </footer>
+
+</body>
+</html>

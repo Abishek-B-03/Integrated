@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sri Bakery</title>
+  <link rel="stylesheet" href="stylesheets/style.css" />
+  <!-- Hamburger toggle script -->
+<script>
+  function toggleMenu() {
+    const navLinks = document.querySelector('.nav-links');
+    navLinks.classList.toggle('open');
+  }
+</script>
+</head>
+<body>
+
+  <!-- ========================
+  NAVBAR
+======================== -->
+<nav class="navbar">
+<div class="brand">Sri Bakery</div>
+
+<!-- Hamburger button (visible only on mobile) -->
+<button class="hamburger" onclick="toggleMenu()">
+ <span></span>
+ <span></span>
+ <span></span>
+</button>
+
+<ul class="nav-links">
+ <li><a href="index.html">Home</a></li>
+ <li><a href="menu.html">Menu</a></li>
+ <li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+  <!-- ========================
+       HERO SECTION
+  ======================== -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Baked Fresh, Every Morning</h1>
+      <p>Taste the warmth of home in every bite — made with love in the heart of Chennai.</p>
+      <a href="menu.html" class="cta-btn">See Our Menu</a>
+    </div>
+  </section>
+
+  <!-- ========================
+       WHY CHOOSE US
+  ======================== -->
+  <section class="why-us">
+    <h2>Why Choose Us?</h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🌅</div>
+        <h3>Fresh Daily</h3>
+        <p>Everything is baked fresh every morning. No day-old stock, ever.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🌿</div>
+        <h3>No Preservatives</h3>
+        <p>100% natural ingredients. What your grandmother would approve of.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">👨‍👩‍👧</div>
+        <h3>Family Recipe</h3>
+        <p>Recipes passed down since 1995. Taste the tradition in every bite.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       OUR SPECIALITIES
+  ======================== -->
+  <section class="specialities">
+    <h2>Our Specialities</h2>
+    <div class="spec-grid">
+      <div class="spec-card">
+        <div class="spec-icon">🍞</div>
+        <h3>Bread Loaf</h3>
+        <p>Soft, fluffy, and perfect for every Chennai breakfast table.</p>
+      </div>
+      <div class="spec-card">
+        <div class="spec-icon">🍪</div>
+        <h3>Butter Cookies</h3>
+        <p>Crispy, melt-in-your-mouth cookies baked to golden perfection.</p>
+      </div>
+      <div class="spec-card">
+        <div class="spec-icon">🎂</div>
+        <h3>Plum Cake</h3>
+        <p>Rich, dense, and loaded with dry fruits — a festive favourite.</p>
+      </div>
+      <div class="spec-card">
+        <div class="spec-icon">🧁</div>
+        <h3>Cream Buns</h3>
+        <p>Pillowy soft buns filled with fresh whipped cream. A crowd pleaser.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       HOW TO ORDER
+  ======================== -->
+  <section class="how-to-order">
+    <h2>How to Order</h2>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-number">1</div>
+        <h3>Browse Menu</h3>
+        <p>Check out our full menu and pick what you love.</p>
+      </div>
+      <div class="step-divider">→</div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <h3>Call or WhatsApp Us</h3>
+        <p>Place your order via call or WhatsApp — quick and easy.</p>
+      </div>
+      <div class="step-divider">→</div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <h3>Pick Up or Delivery</h3>
+        <p>Collect from our store or get it delivered to your door.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       TESTIMONIALS
+  ======================== -->
+  <section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <p class="testi-text">"Sri Bakery's bread has been our family's morning staple for over 10 years. Nothing beats the freshness — you can smell it from the street!"</p>
+        <p class="testi-name">— Meenakshi R., Mylapore</p>
+      </div>
+      <div class="testi-card">
+        <p class="testi-text">"The plum cake during Christmas is something we order every single year. Rich, moist, and absolutely delicious. Highly recommend!"</p>
+        <p class="testi-name">— Karthik S., Adyar</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       FOOTER
+  ======================== -->
+  <footer class="footer">
+    <p>Sri Bakery &copy; 2025. All rights reserved.</p>
+    <a href="https://wa.me/917010284052" class="whatsapp-link" target="_blank">
+      📲 Order on WhatsApp
+    </a>
+  </footer>
+
+</body>
+</html>

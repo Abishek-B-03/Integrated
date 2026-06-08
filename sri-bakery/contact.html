@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Sri Bakery</title>
+  <link rel="stylesheet" href="stylesheets/style.css" />
+
+  <!-- Hamburger toggle script -->
+  <script>
+    function toggleMenu() {
+      const navLinks = document.querySelector('.nav-links');
+      navLinks.classList.toggle('open');
+    }
+  </script>
+</head>
+<body>
+
+  <!-- ========================
+       NAVBAR
+  ======================== -->
+  <nav class="navbar">
+    <div class="brand">Sri Bakery</div>
+    <button class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========================
+       PAGE HEADER
+  ======================== -->
+  <section class="page-header">
+    <h1>Get In Touch</h1>
+    <p>We'd love to hear from you — reach out anytime</p>
+  </section>
+
+  <!-- ========================
+       CONTACT BODY
+  ======================== -->
+  <section class="contact-body">
+
+    <!-- LEFT COLUMN — Contact Info -->
+    <div class="contact-info">
+
+      <h2>Visit Us</h2>
+
+      <!-- Address -->
+      <div class="info-block">
+        <span class="info-icon">📍</span>
+        <div>
+          <p class="info-label">Address</p>
+          <p>No. 12, Anna Salai, Mylapore,<br/>Chennai — 600004</p>
+        </div>
+      </div>
+
+      <!-- Phone -->
+      <div class="info-block">
+        <span class="info-icon">📞</span>
+        <div>
+          <p class="info-label">Phone</p>
+          <a href="tel:+919876543210" class="info-link">+91 98765 43210</a>
+        </div>
+      </div>
+
+      <!-- WhatsApp -->
+      <div class="info-block">
+        <span class="info-icon">💬</span>
+        <div>
+          <p class="info-label">WhatsApp</p>
+          <a href="https://wa.me/919876543210" class="whatsapp-btn" target="_blank">
+            📲 Chat with Us
+          </a>
+        </div>
+      </div>
+
+      <!-- Working Hours -->
+      <div class="info-block">
+        <span class="info-icon">🕐</span>
+        <div>
+          <p class="info-label">Working Hours</p>
+          <p>Mon – Sat: 6:00 AM – 9:00 PM</p>
+          <p>Sunday: 6:00 AM – 1:00 PM</p>
+        </div>
+      </div>
+
+      <!-- Google Map Embed -->
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.0058!2d80.2707!3d13.0368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5267d56a123456%3A0xabcdef!2sMylapore%2C%20Chennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
+          width="100%"
+          height="220"
+          style="border:0; border-radius: 8px;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN — Contact Form -->
+    <div class="contact-form-wrap">
+
+      <h2>Send Us a Message</h2>
+
+      <!-- Thank You Message (hidden by default) -->
+      <div class="thankyou-msg" id="thankyouMsg" style="display:none;">
+        ✅ Thank you! We'll get back to you soon.
+      </div>
+
+      <!-- Contact Form -->
+      <div id="formContainer">
+        <div class="form-group">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" placeholder="Enter your name" />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" placeholder="Enter your phone number" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email (Optional)</label>
+          <input type="email" id="email" placeholder="Enter your email" />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" rows="5" placeholder="Type your message here..."></textarea>
+        </div>
+
+        <!-- Error Message -->
+        <p class="error-msg" id="errorMsg" style="display:none;">
+          ⚠️ Something went wrong. Please try again.
+        </p>
+
+        <button class="submit-btn" id="submitBtn" onclick="submitForm()">
+          Send Message
+        </button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ========================
+       FOOTER
+  ======================== -->
+  <footer class="footer">
+    <p>Sri Bakery &copy; 2025. All rights reserved.</p>
+    <a href="https://wa.me/919876543210" class="whatsapp-link" target="_blank">
+      📲 Order on WhatsApp
+    </a>
+  </footer>
+
+  <!-- ========================
+       FORM SUBMIT SCRIPT
+  ======================== -->
+  <script>
+    async function submitForm() {
+
+      const name    = document.getElementById('fullName').value.trim();
+      const phone   = document.getElementById('phone').value.trim();
+      const email   = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const errorMsg   = document.getElementById('errorMsg');
+      const submitBtn  = document.getElementById('submitBtn');
+
+      // Basic validation
+      if (!name || !phone || !message) {
+        errorMsg.textContent = '⚠️ Please fill in all required fields.';
+        errorMsg.style.display = 'block';
+        return;
+      }
+
+      // Hide any previous error
+      errorMsg.style.display = 'none';
+      submitBtn.textContent  = 'Sending...';
+      submitBtn.disabled     = true;
+
+      try {
+        // =============================================
+        // REPLACE THIS URL WITH YOUR FORMSPREE ENDPOINT
+        // Example: https://formspree.io/f/xyzabcde
+        // =============================================
+        const FORMSPREE_URL = 'https://formspree.io/f/xvzydlzd';
+
+        const response = await fetch(FORMSPREE_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, phone, email, message })
+        });
+
+        if (response.ok) {
+          // Hide form, show thank you
+          document.getElementById('formContainer').style.display = 'none';
+          document.getElementById('thankyouMsg').style.display   = 'block';
+        } else {
+          throw new Error('Server error');
+        }
+
+      } catch (error) {
+        errorMsg.textContent = '⚠️ Something went wrong. Please try again.';
+        errorMsg.style.display  = 'block';
+        submitBtn.textContent   = 'Send Message';
+        submitBtn.disabled      = false;
+      }
+    }
+  </script>
+
+</body>
+</html>
